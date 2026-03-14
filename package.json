@@ -2,7 +2,7 @@
   "name": "tmp-app",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://ishita.github.io/ishitas-personality-quiz",
+  "homepage": "https://ishita-phoenix.github.io/personality-quiz",
   "type": "module",
   "scripts": {
     "dev": "vite",
