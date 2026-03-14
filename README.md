@@ -1,1 +1,1 @@
-It's a fun Personality Quiz [website](https://ishita-phoenix.github.io/personality-quiz) I created right before starting college as a part of the Girls Who Code Summer Immersion Program. I recently converted it into a React website and deployed it using GitHub pages.
+It's a fun [Personality Quiz](https://ishita-phoenix.github.io/personality-quiz) I created right before starting college as a part of the Girls Who Code Summer Immersion Program. I recently converted it into a React website and deployed it using GitHub pages.
